@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "google-sheets": {
+      "command": "python",
+      "args": ["/path/to/server.py"],
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}
